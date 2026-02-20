@@ -36,7 +36,10 @@
    ![Snake animation](https://github.com/larissakoliveira/larissakoliveira/blob/output/github-contribution-grid-snake.svg)
    
 </div>
-    
+
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=larissakoliveira&theme=tokyonight)<br />
+![GitHub Streak](https://streak-stats.demolab.com?user=larissakoliveira&theme=tokyonight)<br/>
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=larissakoliveira&theme=tokyonight)<br/>
     
       
                                                                         
